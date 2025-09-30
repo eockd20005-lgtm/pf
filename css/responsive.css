@@ -1,0 +1,356 @@
+@media (max-width: 1400px) {
+    main .profile {
+        padding: 0;
+        padding-left: 50px;
+    }
+
+    .highlight {
+        font-size: 4rem;
+    }
+
+    .text {
+        font-size: 2rem;
+    }
+
+    .text2,
+    .text3,
+    .text4,
+    .text5,
+    .text6,
+    .text7 {
+        font-size: 1.2rem;
+    }
+
+    section.pro>p {
+        font-size: 4rem;
+    }
+
+    main .profile .info .proimg img {
+        margin-left: 20%;
+    }
+
+    main .profile .info .infotext {
+        width: 60%;
+    }
+
+    main .profile .info .infotext .img-box8 {
+        padding-top: 8%;
+    }
+
+    main .profile .info .infotext .img-box8 p {
+        padding-top: 14%;
+    }
+}
+
+@media screen and (max-width : 1024px) {
+    main .profile .info {
+        flex-direction: column;
+    }
+
+    main .profile .info .proimg {
+        width: 50%;
+        margin: 0 auto;
+    }
+
+    main .profile .info .proimg img {
+        display: block;
+        margin: 0;
+        padding: 0;
+    }
+
+    main .profile .info .infotext {
+        margin: 0 auto;
+    }
+
+    main .profile .info .infotext .img-box7 {
+        background: none;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    main .profile .info .infotext .img-box8 {
+        background: none;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    main .profile .info .infotext .img-box8 p {
+        padding: 0;
+    }
+
+    main .profile .info .infotext .img-box9 {
+        background: none;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    main .profile .info .infotext .img-box9 p {
+        padding: 0;
+    }
+
+    main .profile .info .infotext .img-box10 {
+        background: none;
+        margin: 0 auto;
+        padding: 0;
+    }
+
+    .me {
+        position: relative;
+        height: 140vh;
+    }
+
+    .textbox {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    main .profile {
+        padding: 0;
+    }
+
+    .pro1 a img {
+        width: 80px;
+    }
+}
+
+@media screen and (max-width : 768px) {
+    html {
+        font-size: 13px;
+    }
+
+    header nav {
+        width: 70%;
+    }
+
+    header h1 {
+        padding-top: 30px;
+        padding-right: 50px;
+    }
+
+    header nav ul {
+        justify-content: space-between;
+    }
+
+    .gallery .gallery-header {
+        padding: 2rem;
+    }
+
+    .gallery-collection li .inner .txt h3 {
+        padding-top: 0;
+    }
+
+    .me {
+        height: 100vh;
+    }
+
+    section.pro {
+        height: 80vh;
+    }
+
+    section.pro img {
+        width: 200px;
+    }
+
+    section.pro .pro1 a img {
+        width: 100px;
+    }
+
+    .pro1 .youtube img {
+        width: 1000px;
+        left: -250px;
+    }
+
+    .pro1 .notion img {
+        top: -350px;
+        left: -100px;
+    }
+    .pro1 .naver img {
+       top: -200px;
+        left: -150px;
+    }
+    .pro1 .insta img {
+       top: -150px;
+        left: 30px;
+    }
+}
+
+@media screen and (max-width : 550px) {
+    html {
+        font-size: 12px;
+    }
+
+    .gallery {
+        flex-direction: column;
+    }
+
+    .gallery .gallery-header {
+        width: 100%;
+    }
+
+    main .gallery .gallery-header h2 {
+        text-align: center;
+    }
+
+    main .gallery .gallery-collection {
+        width: 90%;
+        margin: 0 auto;
+        padding-top: 10px;
+        padding-bottom: 30px;
+    }
+
+    .gallery .gallery-collection li {
+        padding: 0;
+    }
+
+    main .jieun {
+        display: none;
+
+    }
+
+    .me {
+        height: auto;
+    }
+
+    main .profile {
+        width: 100%;
+    }
+
+    .textbox {
+        position: static;
+    }
+
+    section.pro {
+        height: 60vh;
+    }
+
+    section.pro img {
+        width: 100px;
+    }
+
+    section.pro>p {
+        z-index: 99;
+        bottom: 40%;
+        width: 100%;
+        text-align: center;
+    }
+
+    .pro1 .youtube img {
+        top: -320px;
+        left: -250px;
+    }
+    .pro1 .notion img {
+        top: -200px;
+        left: -70px;
+    }
+    .pro1 .tiktok img {
+        top: -230px;
+        left: -400px;
+    }
+    .pro1 .naver img {
+        left: -250px;
+    }
+    .pro1 .insta img {
+        top: -320px;
+        left: -40px;
+    }
+}
+@media screen and (max-width : 425px) {
+    main .profile {
+        width: 90%;
+        margin: 0 auto;
+    }
+    .highlight {
+        font-size: 3rem;
+        letter-spacing: -1px;
+    }
+    .highlight2, .highlight3 {
+        font-size: 2.5rem;
+    }
+    main .gallery .gallery-collection {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .gallery-collection li .inner .txt {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width:  80%;
+        margin: 0 auto;
+    }
+    .gallery-collection li .inner .txt h3 {
+        margin-bottom: 10px;
+        padding-top: 20px;
+    }
+    .gallery-collection li:hover .inner .txt h3 {
+        padding-top: 20px;
+    }
+    .gallery-collection li .inner .txt p {
+        font-size: 1.5rem;
+    }
+    .gallery-collection li:hover .inner .txt p {
+        color: #fff;
+    }
+    .gallery-collection li::before {
+        width: 100%;
+    }
+    .gallery-collection li .inner figure video {
+        width: 100%;
+        height: 285px;
+    }
+    section.pro {
+        height: 55vh;
+    }
+    .popup.on{
+        width: 100%;
+        height: 90%;
+    }
+    .popup figure video{
+        width: 300px;
+        height: 500px;
+        position: absolute;
+        top: 30%; left: 30px;
+    }
+    .popup .txt {
+        position: relative;
+    }
+    .popup .txt h2{
+        font-size: 2rem;
+        text-align: left;
+       
+    }
+    .popup .txt p{
+        font-size: 1.2rem;
+        text-align: left;
+        margin-bottom: 10px;
+    }
+    .popup .txt button{
+        font-size: 1.5rem;
+        text-align: left;
+    }
+
+    section.pro .pro1 a img {
+        width: 50px;
+    }
+    .pro1 .youtube img {
+        top: -200px;
+        left: -200px;
+    }
+    .pro1 .notion img {
+        top: -240px;
+        left: -30px;
+    }
+    .pro1 .tiktok img {
+        top: -250px;
+        left: -130px;
+    }
+    .pro1 .naver img {
+        top: -180px;
+        left: -90px;
+    }
+    .pro1 .insta img {
+        top: -300px;
+        left: -10px;
+    }
+}

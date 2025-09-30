@@ -1,0 +1,578 @@
+@charset "utf-8";
+
+@font-face {
+    font-family: 'Sweet';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2304-2@1.0/SUITE-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'ImHyeMin';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2106@1.1/IM_Hyemin-Regular.woff2') format('woff');
+    font-weight: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'SchoolSafetySchedule';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2508-2@1.0/HakgyoansimSiganpyoR.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'MitmiFont';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2402_1@1.0/Ownglyph_meetme-Rg.woff2') format('woff2');
+    font-weight: normal;
+    font-display: swap;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* 머리 */
+header {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    z-index: 9;
+}
+
+header h1 {
+    padding-top: 50px;
+    text-align: right;
+    padding-right: 100px;
+    position: relative;
+    font-size: 1.5rem;
+    font-style: italic;
+    font-family: "Montserrat", sans-serif;
+    color: rgb(228, 228, 228);
+    opacity: 50%;
+    z-index: 9;
+}
+
+header nav {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translate(-50%, 0);
+    z-index: 9;
+}
+
+header nav ul {
+    display: flex;
+    gap: 20px;
+    margin: 0 auto;
+    font-family: 'Sweet';
+    font-size: 1.3rem;
+}
+
+header nav ul li {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+header nav ul li:hover {
+    color: #ff7474;
+}
+
+header nav ul li.on {
+    color: #ff7474;
+    font-weight: bold;
+}
+
+.video-box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+}
+
+.video-box video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.video-box p {
+    color: rgb(158, 154, 154);
+    font-size: 2rem;
+    text-align: center;
+    z-index: 9;
+}
+
+/* 몸통 */
+main {
+    width: 100%;
+    background: linear-gradient(to bottom, rgb(255, 135, 155), rgb(255, 239, 239));
+    background-color: rgb(255, 219, 219);
+    font-family: 'Sweet';
+}
+
+main .gallery .gallery-header h2 {
+    font-family: "Montserrat", sans-serif;
+}
+
+main .gallery1 .gallery-collection p {
+    font-family: "Montserrat", sans-serif;
+}
+
+main .gallery2 .popup .txt button {
+    font-family: "Montserrat", sans-serif;
+}
+
+.gallery {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    position: relative;
+}
+
+.gallery .gallery-header {
+    width: 20%;
+    height: 100%;
+    padding: 10vh 5vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: rgb(0, 0, 0);
+}
+
+.gallery {
+    width: 100%;
+    height: 100%;
+}
+
+.gallery .gallery-collection {
+    display: flex;
+    width: 80%;
+    height: 100%;
+    padding-top: 15vh;
+}
+
+.gallery .gallery-collection li {
+    flex: 1;
+    padding: 70px 40px 100px;
+    cursor: pointer;
+    opacity: 0.6;
+    transition: all .5s;
+    position: relative;
+}
+
+.gallery-collection li::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -150px;
+    width: 80%;
+    height: 95%;
+    background-color: rgb(99, 99, 99);
+    opacity: 0;
+    visibility: hidden;
+    transition: all .5s;
+}
+
+.gallery-collection li:hover::before {
+    left: 0;
+    opacity: 2;
+    visibility: visible;
+}
+
+.gallery-collection li:hover {
+    flex: 1.5;
+    opacity: 1;
+}
+
+.gallery-collection li .inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: space-between;
+    height: 100%;
+    position: relative;
+}
+
+.gallery-collection li .inner .txt {
+    width: 100%;
+    transition: all 5s;
+}
+
+.gallery-collection li .inner .txt h3 {
+    font-size: 2rem;
+    color: rgb(255, 255, 255);
+    padding-top: 70px;
+    margin-bottom: 40px;
+    transition: all .5s;
+}
+
+.gallery-collection li:hover .inner .txt h3 {
+    font-size: 4rem;
+    padding-top: 0;
+}
+
+.gallery-collection li .inner .txt h3::after {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 2px;
+    background-color: rgb(68, 68, 68);
+    margin-top: 20px;
+    transition: all .5s;
+}
+
+.gallery-collection li:hover .inner .txt h3::after {
+    background-color: rgb(255, 86, 247);
+    width: 120px;
+}
+
+.gallery-collection li:hover .inner .txt {
+    width: 75%;
+}
+
+.gallery-collection li .inner .txt p {
+    color: rgb(0, 0, 0);
+}
+
+.gallery-collection li .inner figure {
+    width: 100%;
+    height: 30%;
+}
+
+.gallery-collection li .inner figure video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.popup {
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    padding: 20vh 7vw 14vh 20vw;
+    background-color: #222;
+    display: flex;
+    justify-content: space-between;
+    z-index: 9;
+    opacity: 0;
+    transition: all .5s;
+}
+
+.popup.on {
+    left: 0;
+    opacity: 1;
+}
+
+.popup .txt {
+    width: 25%;
+    height: 100%;
+}
+
+.popup .txt h2 {
+    font-size: 5rem;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.popup .txt p {
+    font-size: 1.5rem;
+    margin-bottom: 60px;
+    color: #777;
+}
+
+.popup .txt button {
+    font-size: 2rem;
+    background-color: transparent;
+    color: rgb(255, 0, 200);
+    border: none;
+    cursor: pointer;
+}
+
+.popup figure {
+    width: 70%;
+    height: 100%;
+}
+
+.popup figure video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* main .img-box5{
+    position: absolute;
+    top: 0; left: 0;
+} */
+
+main .me {
+    width: 100%;
+    display: flex;
+    overflow-x: hidden;
+}
+
+main .profile {
+    width: 50%;
+    padding: 0 5rem;
+}
+main .profile .info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 3rem;
+    font-family: 'SchoolSafetySchedule';
+}
+main .profile .info .proimg{
+    width: 30%;
+}
+main .profile .info .proimg img {
+    width: 100%;
+    padding-top: 50%;
+    margin-left: 50%;
+}
+main .profile .info .infotext {
+    width: 50%;
+}
+main .profile .info .infotext .img-box7 {
+    margin: 1rem 10rem 0 0;
+    font-size: 2rem;
+    text-align: center;
+    line-height: 2;
+    background: url('../images/1594856884353.png') no-repeat center/100%;
+}
+
+main .profile .info .infotext .img-box7 p{
+    padding-bottom: 5%;
+}
+
+main .profile .info .infotext .img-box8 {
+    margin: 0 1rem 1rem 5rem;
+    padding-top: 10%;
+    font-size: 1.5rem;
+    text-align: center;
+    line-height: 2;
+    background: url('../images/1594856884353.png') no-repeat center/100%;
+}
+
+main .profile .info .infotext .img-box8 p{
+    padding-bottom: 17%;
+}
+
+main .profile .info .infotext .img-box9 {
+    margin: 1rem 1.5rem 1.5rem 3rem;
+    padding-top: 5%;
+    font-size: 1.5rem;
+    text-align: center;
+    line-height: 3;
+    background: url('../images/1594856884353.png') no-repeat center/100%;
+}
+
+main .profile .info .infotext .img-box9 p{
+    padding-bottom: 10%;
+}
+
+main .profile .info .infotext .img-box10 {
+    margin: 1rem 5rem 1rem 8rem;
+    font-size: 1.5rem;
+    text-align: center;
+    line-height: 2;
+    background: url('../images/1594856884353.png') no-repeat center/100%;
+}
+
+main .profile .info .infotext .img-box10 p{
+    padding-bottom: 5%;
+}
+main .jieun {
+    width: 50%;
+}
+
+main .jieun img {
+    width: 100%;
+}
+
+main .gallery .gallery-collection {
+    width: 80%;
+    height: 30%;
+    display: flex;
+    position: relative;
+}
+
+.gallery2 {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.gallery2 {
+    position: relative;
+}
+
+
+.popup.on {
+    left: 0;
+    opacity: 1;
+}
+
+.textbox>* {
+    font-family: 'SchoolSafetySchedule';
+    letter-spacing: 0.5px;
+    line-height: 1.7;
+}
+
+.text {
+    font-size: 2.5rem;
+    line-height: 1.2;
+}
+.text2 {
+    font-size: 1.5rem;
+}
+.text3 {
+    font-size: 1.5rem;
+}
+
+.text4 {
+    font-size: 1.5rem;
+}
+
+.text5 {
+    font-size: 1.5rem;
+}
+
+.text6 {
+    font-size: 1.5rem;
+}
+
+.text6 p {}
+
+.text7 {
+    font-size: 1.5rem;
+}
+
+.text7 p {}
+
+.highlight {
+    font-family: 'MitmiFont';
+    font-size: 5rem;
+    color: rgb(255, 0, 128);
+    font-weight: bold;
+}
+
+.highlight2 {
+    font-family: 'SchoolSafetySchedule';
+    font-size: 3rem;
+    color: rgb(255, 0, 128);
+    font-weight: bold;
+}
+
+.highlight3 {
+    font-family: 'SchoolSafetySchedule';
+    font-size: 3rem;
+    color: rgb(255, 0, 128);
+    font-weight: bold;
+}
+
+section.pro {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+
+section.site1{
+
+}
+section.site1 a img{
+    width: 100px;
+}
+
+
+
+section.pro > * {
+    position: absolute;
+    bottom: 0;
+}
+section.pro > p {
+    left: 50%;
+    bottom: 50%;
+    transform: translate(-50%, 50%);
+    font-size: 5rem;
+}
+section.pro img{
+    width: 300px;
+}
+section.pro{
+    font-family: 'SchoolSafetySchedule';
+}
+.pro1 {
+    right: 0;
+}
+.pro1 a img {
+    width: 100px;
+    position: absolute;
+    top: -150px;
+}
+.pro1 .naver img {
+    left: -200px;
+    transform: rotate(10deg);
+}
+.pro1 .insta img {
+    left: 0;
+    transform: rotate(-10deg);
+}
+.pro1 .tiktok img {
+    width: 80px;
+    top: -300px;
+    left: 50px;
+    transform: rotate(5deg);
+}
+.pro1 .notion img {
+    top: -300px;
+    left: -100px;
+    transform: rotate(-6deg);
+}
+.pro1 .youtube img {
+    width: 100px;
+    top: -300px;
+    left: -250px;
+    transform: rotate(3deg);
+}
+.pro2 {
+    left: 5%;
+}
+.pro2 img {
+    height: 50%;
+    object-fit: contain;
+}
+.pro3 {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+footer{
+    width: 100%;
+    background-color: rgb(255, 228, 228);
+}
+
+footer p{
+    text-align: center;
+    font-family: 'SchoolSafetySchedule';
+    color: rgb(59, 59, 59);
+    font-size:1.5rem;
+    padding: 20px 0;
+}
